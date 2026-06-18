@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Art Events and Competition Registration</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-bar" aria-label="Main navigation">
+        <a class="brand" href="#home">Salem Art Circle</a>
+        <div class="nav-links">
+          <a href="#events">Events</a>
+          <a href="#upload">Upload Art</a>
+          <a href="#competition">Register</a>
+        </div>
+      </nav>
+
+      <section id="home" class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Community art showcase</p>
+          <h1>Celebrate local art, artists, and craft traditions.</h1>
+          <p>
+            Explore upcoming art event categories, preview your artwork details,
+            and register for the upcoming art competition at The Explorer.
+          </p>
+          <a class="button primary" href="#competition">Register for competition</a>
+        </div>
+        <div class="hero-art" aria-label="Art themed illustration" role="img">
+          <img src="art-theme.svg" alt="Colorful paint palette and art tools" />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="event-summary" aria-labelledby="event-details-title">
+        <div>
+          <p class="eyebrow">Event details</p>
+          <h2 id="event-details-title">28th June 2026</h2>
+        </div>
+        <address>
+          The Explorer<br />
+          2nd Cross, Gandhi Road<br />
+          Salem - 7
+        </address>
+      </section>
+
+      <section id="events" class="section" aria-labelledby="events-title">
+        <div class="section-heading">
+          <p class="eyebrow">Displayed art events</p>
+          <h2 id="events-title">Event categories</h2>
+          <p>
+            These categories can be shown to visitors as the available art event
+            areas.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="category-card">
+            <span>01</span>
+            <h3>Watercolor painting</h3>
+          </article>
+          <article class="category-card">
+            <span>02</span>
+            <h3>Oil painting</h3>
+          </article>
+          <article class="category-card">
+            <span>03</span>
+            <h3>Charcoal sketching</h3>
+          </article>
+          <article class="category-card">
+            <span>04</span>
+            <h3>Pottery</h3>
+          </article>
+          <article class="category-card">
+            <span>05</span>
+            <h3>Embroidery</h3>
+          </article>
+          <article class="category-card">
+            <span>06</span>
+            <h3>Crochet</h3>
+          </article>
+          <article class="category-card">
+            <span>07</span>
+            <h3>Pencil sketching</h3>
+          </article>
+          <article class="category-card">
+            <span>08</span>
+            <h3>Tanjore paintings</h3>
+          </article>
+        </div>
+      </section>
+
+      <section id="upload" class="section split-section" aria-labelledby="upload-title">
+        <div class="section-heading">
+          <p class="eyebrow">Artwork preview</p>
+          <h2 id="upload-title">Upload artwork details</h2>
+          <p>
+            Add an artwork image, artist name, medium, and title. This demo only
+            previews the details in your browser and does not store them.
+          </p>
+        </div>
+
+        <form class="panel form-panel" id="artwork-form">
+          <label>
+            Artist name
+            <input
+              type="text"
+              id="artist-name"
+              name="artistName"
+              placeholder="Example: Meera Raman"
+              required
+            />
+          </label>
+
+          <label>
+            Medium used
+            <input
+              type="text"
+              id="medium-used"
+              name="mediumUsed"
+              placeholder="Example: Watercolor on paper"
+              required
+            />
+          </label>
+
+          <label>
+            Artwork title
+            <input
+              type="text"
+              id="art-title"
+              name="artTitle"
+              placeholder="Example: Morning at Salem"
+              required
+            />
+          </label>
+
+          <label>
+            Artwork picture
+            <input type="file" id="art-file" name="artFile" accept="image/*" required />
+          </label>
+
+          <button class="button secondary" type="submit">Preview artwork</button>
+        </form>
+
+        <aside class="panel preview-panel" aria-live="polite">
+          <div class="image-preview" id="image-preview">
+            <span>No image selected yet</span>
+          </div>
+          <div class="preview-copy">
+            <p class="eyebrow">Preview</p>
+            <h3 id="preview-title">Artwork title will appear here</h3>
+            <p id="preview-artist">Artist details will appear here.</p>
+            <p id="preview-medium">Medium details will appear here.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section
+        id="competition"
+        class="section competition-section"
+        aria-labelledby="competition-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Upcoming art competition</p>
+          <h2 id="competition-title">Competition registration</h2>
+          <p>
+            Choose an art form and enter the participant age. The page checks the
+            age rule before showing a confirmation.
+          </p>
+        </div>
+
+        <div class="competition-layout">
+          <form class="panel form-panel" id="registration-form">
+            <label>
+              Participant name
+              <input
+                type="text"
+                id="participant-name"
+                name="participantName"
+                placeholder="Example: Arjun Kumar"
+                required
+              />
+            </label>
+
+            <label>
+              Age
+              <input
+                type="number"
+                id="participant-age"
+                name="participantAge"
+                min="1"
+                max="120"
+                placeholder="Example: 15"
+                required
+              />
+            </label>
+
+            <label>
+              Art form
+              <select id="art-form" name="artForm" required>
+                <option value="">Select an art form</option>
+                <option value="Water color" data-min-age="12">Water color - age 12+</option>
+                <option value="Oil painting" data-min-age="15">Oil painting - age 15+</option>
+                <option value="Pencil sketching" data-min-age="7">
+                  Pencil sketching - age 7+
+                </option>
+                <option value="Pottery" data-min-age="15">Pottery - age 15+</option>
+                <option value="Crochet" data-min-age="10">Crochet - age 10+</option>
+              </select>
+            </label>
+
+            <p class="helper-text" id="eligibility-note">
+              Select an art form to see the minimum age.
+            </p>
+
+            <button class="button primary" type="submit">Check and register</button>
+          </form>
+
+          <aside class="panel rules-panel">
+            <h3>Competition art forms</h3>
+            <ul>
+              <li>Water color: age 12 and above</li>
+              <li>Oil painting: age 15 and above</li>
+              <li>Pencil sketching: age 7 and above</li>
+              <li>Pottery: age 15 and above</li>
+              <li>Crochet: age 10 and above</li>
+            </ul>
+            <div class="message" id="registration-message" aria-live="polite">
+              Registration confirmation will appear here.
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        This is a browser-only demo. Information is shown on screen but is not
+        saved to a database.
+      </p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

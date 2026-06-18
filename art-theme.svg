@@ -1,0 +1,24 @@
+<svg width="720" height="620" viewBox="0 0 720 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="620" rx="44" fill="#FFF3DF"/>
+  <circle cx="144" cy="116" r="78" fill="#F2B84B" opacity="0.8"/>
+  <circle cx="594" cy="130" r="96" fill="#D96C75" opacity="0.55"/>
+  <circle cx="575" cy="502" r="70" fill="#3B7A65" opacity="0.55"/>
+  <path d="M139 485C187 389 258 331 352 311C467 287 553 219 610 105" stroke="#B85F3C" stroke-width="22" stroke-linecap="round"/>
+  <path d="M105 523C157 427 231 363 327 331C448 290 543 214 613 91" stroke="#2F211D" stroke-width="8" stroke-linecap="round" opacity="0.25"/>
+  <ellipse cx="328" cy="326" rx="178" ry="128" fill="#F7EAD8" stroke="#2F211D" stroke-width="8"/>
+  <circle cx="238" cy="294" r="34" fill="#D96C75"/>
+  <circle cx="306" cy="253" r="31" fill="#F2B84B"/>
+  <circle cx="389" cy="260" r="34" fill="#3B7A65"/>
+  <circle cx="442" cy="329" r="32" fill="#B85F3C"/>
+  <path d="M325 376C309 405 327 435 365 427C396 421 408 386 383 368C363 354 338 354 325 376Z" fill="#FFF9F0" stroke="#2F211D" stroke-width="7"/>
+  <rect x="157" y="177" width="73" height="274" rx="34" transform="rotate(-25 157 177)" fill="#2F211D"/>
+  <rect x="179" y="166" width="30" height="283" rx="15" transform="rotate(-25 179 166)" fill="#6E5A50"/>
+  <path d="M89 86L157 54L169 147L119 170L89 86Z" fill="#D96C75" stroke="#2F211D" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M117 169C142 200 181 189 196 162C209 210 180 253 137 256C98 259 76 219 117 169Z" fill="#3B7A65" opacity="0.85"/>
+  <rect x="471" y="346" width="58" height="188" rx="29" transform="rotate(22 471 346)" fill="#B85F3C"/>
+  <path d="M517 332L588 361L535 434L484 413L517 332Z" fill="#F2B84B" stroke="#2F211D" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M493 523C513 540 548 539 572 520" stroke="#2F211D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M92 373C134 353 169 357 197 385" stroke="#D96C75" stroke-width="14" stroke-linecap="round"/>
+  <path d="M498 173C538 148 576 147 612 170" stroke="#3B7A65" stroke-width="14" stroke-linecap="round"/>
+  <path d="M219 532C262 510 301 509 337 528" stroke="#F2B84B" stroke-width="14" stroke-linecap="round"/>
+</svg>
