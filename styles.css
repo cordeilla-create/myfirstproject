@@ -157,6 +157,13 @@ img {
   background: var(--saffron);
 }
 
+.button.quiet {
+  margin-top: 1rem;
+  color: var(--clay);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(184, 95, 60, 0.24);
+}
+
 .button:hover,
 .button:focus {
   transform: translateY(-1px);
@@ -246,6 +253,41 @@ address {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
   line-height: 1.1;
+}
+
+.category-artworks {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.mini-artwork-card {
+  overflow: hidden;
+  border: 1px solid rgba(80, 53, 37, 0.1);
+  border-radius: 1rem;
+  background: rgba(255, 249, 240, 0.86);
+}
+
+.mini-artwork-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.mini-artwork-copy {
+  padding: 0.75rem;
+}
+
+.mini-artwork-copy h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.mini-artwork-copy p,
+.empty-state {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .split-section,
@@ -340,6 +382,46 @@ select:focus {
   padding-left: 1.2rem;
 }
 
+.registrations-panel {
+  margin-top: 1.25rem;
+}
+
+.registrations-panel h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+}
+
+.registrations-panel p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.registrations-list {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.registration-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) 0.5fr minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  background: var(--cream);
+}
+
+.registration-card span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.registration-card strong {
+  display: block;
+  color: var(--ink);
+}
+
 .message {
   margin-top: 1rem;
   padding: 1rem;
@@ -375,6 +457,10 @@ footer {
   .card-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .registration-card {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (max-width: 620px) {
@@ -389,6 +475,10 @@ footer {
   }
 
   .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-card {
     grid-template-columns: 1fr;
   }
 }

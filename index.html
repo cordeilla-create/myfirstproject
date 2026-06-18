@@ -14,6 +14,7 @@
           <a href="#events">Events</a>
           <a href="#upload">Upload Art</a>
           <a href="#competition">Register</a>
+          <a href="#registrations">Participants</a>
         </div>
       </nav>
 
@@ -51,45 +52,57 @@
           <p class="eyebrow">Displayed art events</p>
           <h2 id="events-title">Event categories</h2>
           <p>
-            These categories can be shown to visitors as the available art event
-            areas.
+            Uploaded artwork is saved in this browser and displayed under the
+            category selected by the user.
           </p>
         </div>
 
         <div class="card-grid">
-          <article class="category-card">
+          <article class="category-card" data-category-card="Watercolor painting">
             <span>01</span>
             <h3>Watercolor painting</h3>
+            <div class="category-artworks" data-gallery="Watercolor painting"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Oil painting">
             <span>02</span>
             <h3>Oil painting</h3>
+            <div class="category-artworks" data-gallery="Oil painting"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Charcoal sketching">
             <span>03</span>
             <h3>Charcoal sketching</h3>
+            <div class="category-artworks" data-gallery="Charcoal sketching"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Pottery">
             <span>04</span>
             <h3>Pottery</h3>
+            <div class="category-artworks" data-gallery="Pottery"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Embroidery">
             <span>05</span>
             <h3>Embroidery</h3>
+            <div class="category-artworks" data-gallery="Embroidery"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Crochet">
             <span>06</span>
             <h3>Crochet</h3>
+            <div class="category-artworks" data-gallery="Crochet"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Pencil sketching">
             <span>07</span>
             <h3>Pencil sketching</h3>
+            <div class="category-artworks" data-gallery="Pencil sketching"></div>
           </article>
-          <article class="category-card">
+          <article class="category-card" data-category-card="Tanjore paintings">
             <span>08</span>
             <h3>Tanjore paintings</h3>
+            <div class="category-artworks" data-gallery="Tanjore paintings"></div>
           </article>
         </div>
+
+        <button class="button quiet" type="button" id="clear-artworks">
+          Clear saved artwork
+        </button>
       </section>
 
       <section id="upload" class="section split-section" aria-labelledby="upload-title">
@@ -97,8 +110,8 @@
           <p class="eyebrow">Artwork preview</p>
           <h2 id="upload-title">Upload artwork details</h2>
           <p>
-            Add an artwork image, artist name, medium, and title. This demo only
-            previews the details in your browser and does not store them.
+            Add an artwork image, artist name, medium, title, and category. This
+            demo stores the details only in this browser, not in a database.
           </p>
         </div>
 
@@ -137,11 +150,31 @@
           </label>
 
           <label>
+            Event category
+            <select id="art-category" name="artCategory" required>
+              <option value="">Select a category</option>
+              <option value="Watercolor painting">Watercolor painting</option>
+              <option value="Oil painting">Oil painting</option>
+              <option value="Charcoal sketching">Charcoal sketching</option>
+              <option value="Pottery">Pottery</option>
+              <option value="Embroidery">Embroidery</option>
+              <option value="Crochet">Crochet</option>
+              <option value="Pencil sketching">Pencil sketching</option>
+              <option value="Tanjore paintings">Tanjore paintings</option>
+            </select>
+          </label>
+
+          <label>
             Artwork picture
             <input type="file" id="art-file" name="artFile" accept="image/*" required />
           </label>
 
-          <button class="button secondary" type="submit">Preview artwork</button>
+          <p class="helper-text">
+            For this no-database version, use smaller images. Very large images
+            may exceed browser storage limits.
+          </p>
+
+          <button class="button secondary" type="submit">Save artwork locally</button>
         </form>
 
         <aside class="panel preview-panel" aria-live="polite">
@@ -153,6 +186,7 @@
             <h3 id="preview-title">Artwork title will appear here</h3>
             <p id="preview-artist">Artist details will appear here.</p>
             <p id="preview-medium">Medium details will appear here.</p>
+            <p id="preview-category">Category details will appear here.</p>
           </div>
         </aside>
       </section>
@@ -232,13 +266,33 @@
             </div>
           </aside>
         </div>
+
+        <section
+          id="registrations"
+          class="panel registrations-panel"
+          aria-labelledby="registrations-title"
+        >
+          <div>
+            <p class="eyebrow">Saved in this browser</p>
+            <h3 id="registrations-title">Registered participants</h3>
+            <p>
+              Successful registrations appear here after the age rule is passed.
+            </p>
+          </div>
+
+          <div class="registrations-list" id="registrations-list" aria-live="polite"></div>
+
+          <button class="button quiet" type="button" id="clear-registrations">
+            Clear saved registrations
+          </button>
+        </section>
       </section>
     </main>
 
     <footer>
       <p>
-        This is a browser-only demo. Information is shown on screen but is not
-        saved to a database.
+        This is a browser-only demo. Information is saved in this browser, but
+        not in a shared database.
       </p>
     </footer>
 
